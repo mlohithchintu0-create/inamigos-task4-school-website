@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="100%" height="100%">
+  <defs>
+    <linearGradient id="stemBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05192d"/>
+      <stop offset="50%" stop-color="#082d4a"/>
+      <stop offset="100%" stop-color="#07485b"/>
+    </linearGradient>
+    <pattern id="stemGrid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="rgba(56, 189, 248, 0.08)" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="url(#stemBg)"/>
+  <rect width="1600" height="900" fill="url(#stemGrid)"/>
+  
+  <!-- Glowing Tech Circles -->
+  <circle cx="1300" cy="450" r="280" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="12,12" opacity="0.4"/>
+  <circle cx="1300" cy="450" r="210" fill="none" stroke="#d4af37" stroke-width="3" opacity="0.5"/>
+  <circle cx="1300" cy="450" r="140" fill="rgba(56, 189, 248, 0.05)"/>
+  
+  <!-- Giant Atom Model Graphic on Right -->
+  <ellipse cx="1300" cy="450" rx="240" ry="80" fill="none" stroke="#38bdf8" stroke-width="3" transform="rotate(30, 1300, 450)" opacity="0.7"/>
+  <ellipse cx="1300" cy="450" rx="240" ry="80" fill="none" stroke="#f59e0b" stroke-width="3" transform="rotate(-30, 1300, 450)" opacity="0.7"/>
+  <ellipse cx="1300" cy="450" rx="240" ry="80" fill="none" stroke="#10b981" stroke-width="3" transform="rotate(90, 1300, 450)" opacity="0.7"/>
+  <circle cx="1300" cy="450" r="25" fill="#d4af37" filter="drop-shadow(0 0 15px #d4af37)"/>
+  
+  <!-- Lab Workstation Silhouette -->
+  <rect x="0" y="700" width="1600" height="200" fill="#040e1a"/>
+  <rect x="100" y="580" width="220" height="130" rx="8" fill="#0f2b48" stroke="#38bdf8" stroke-width="2"/>
+  <line x1="210" y1="710" x2="210" y2="740" stroke="#38bdf8" stroke-width="5"/>
+  <line x1="160" y1="740" x2="260" y2="740" stroke="#38bdf8" stroke-width="5" stroke-linecap="round"/>
+  <!-- Beakers &amp; Flasks -->
+  <path d="M400 700 L425 630 L425 570 L455 570 L455 630 L480 700 Z" fill="rgba(56, 189, 248, 0.25)" stroke="#38bdf8" stroke-width="3"/>
+  <path d="M415 670 Q440 680 465 670 L475 695 L405 695 Z" fill="#38bdf8" opacity="0.6"/>
+  
+  <path d="M530 700 L530 600 L570 600 L570 700 Z" fill="rgba(245, 158, 11, 0.25)" stroke="#f59e0b" stroke-width="3"/>
+  <rect x="535" y="640" width="30" height="55" fill="#f59e0b" opacity="0.6"/>
+</svg>

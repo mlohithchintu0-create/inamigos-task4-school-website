@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="100%" height="100%">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#07182c"/>
+      <stop offset="50%" stop-color="#0f2b4c"/>
+      <stop offset="100%" stop-color="#184373"/>
+    </linearGradient>
+    <linearGradient id="buildingGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a5f"/>
+      <stop offset="100%" stop-color="#0c2340"/>
+    </linearGradient>
+    <linearGradient id="goldAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#f5d77f"/>
+    </linearGradient>
+  </defs>
+  <!-- Sky -->
+  <rect width="1600" height="900" fill="url(#skyGrad)"/>
+  
+  <!-- Stars / Particles -->
+  <circle cx="150" cy="120" r="2" fill="#ffffff" opacity="0.6"/>
+  <circle cx="320" cy="80" r="1.5" fill="#ffffff" opacity="0.5"/>
+  <circle cx="580" cy="140" r="2.5" fill="#ffffff" opacity="0.4"/>
+  <circle cx="920" cy="90" r="1.5" fill="#ffffff" opacity="0.7"/>
+  <circle cx="1200" cy="130" r="2" fill="#ffffff" opacity="0.5"/>
+  <circle cx="1450" cy="100" r="3" fill="#ffffff" opacity="0.6"/>
+
+  <!-- Distant Hills (Visakhapatnam Eastern Ghats) -->
+  <path d="M0 650 Q 250 500, 500 620 T 1000 580 T 1600 640 L 1600 900 L 0 900 Z" fill="#091d33" opacity="0.7"/>
+  <path d="M0 690 Q 300 560, 650 670 T 1300 630 T 1600 680 L 1600 900 L 0 900 Z" fill="#0b2440" opacity="0.85"/>
+
+  <!-- Main School Building Architecture -->
+  <!-- Left Wing -->
+  <rect x="250" y="480" width="340" height="260" fill="url(#buildingGrad)" rx="6"/>
+  <!-- Right Wing -->
+  <rect x="1010" y="480" width="340" height="260" fill="url(#buildingGrad)" rx="6"/>
+  <!-- Central Majestic Tower -->
+  <rect x="590" y="380" width="420" height="360" fill="#132e4e" rx="8"/>
+  <polygon points="570,380 800,240 1030,380" fill="#0c2340" stroke="url(#goldAccent)" stroke-width="3"/>
+  
+  <!-- Clock on Tower -->
+  <circle cx="800" cy="330" r="36" fill="#ffffff" stroke="#d4af37" stroke-width="4"/>
+  <line x1="800" y1="330" x2="800" y2="310" stroke="#0c2340" stroke-width="3" stroke-linecap="round"/>
+  <line x1="800" y1="330" x2="816" y2="330" stroke="#0c2340" stroke-width="2.5" stroke-linecap="round"/>
+  
+  <!-- Central Grand Entrance -->
+  <path d="M730 740 L730 580 Q800 520 870 580 L870 740 Z" fill="#061527"/>
+  <line x1="800" y1="520" x2="800" y2="740" stroke="#d4af37" stroke-width="2"/>
+  
+  <!-- Symmetrical Windows Grid with Warm Illumination -->
+  <!-- Tower Windows -->
+  <rect x="650" y="440" width="45" height="70" rx="4" fill="#fdf0cd" opacity="0.9"/>
+  <rect x="730" y="440" width="45" height="70" rx="4" fill="#fdf0cd" opacity="0.9"/>
+  <rect x="825" y="440" width="45" height="70" rx="4" fill="#fdf0cd" opacity="0.9"/>
+  <rect x="905" y="440" width="45" height="70" rx="4" fill="#fdf0cd" opacity="0.9"/>
+  
+  <!-- Left Wing Windows -->
+  <g fill="#fce59f" opacity="0.85">
+    <rect x="290" y="520" width="40" height="55" rx="3"/><rect x="350" y="520" width="40" height="55" rx="3"/><rect x="410" y="520" width="40" height="55" rx="3"/><rect x="470" y="520" width="40" height="55" rx="3"/>
+    <rect x="290" y="610" width="40" height="55" rx="3"/><rect x="350" y="610" width="40" height="55" rx="3"/><rect x="410" y="610" width="40" height="55" rx="3"/><rect x="470" y="610" width="40" height="55" rx="3"/>
+  </g>
+  
+  <!-- Right Wing Windows -->
+  <g fill="#fce59f" opacity="0.85">
+    <rect x="1050" y="520" width="40" height="55" rx="3"/><rect x="1110" y="520" width="40" height="55" rx="3"/><rect x="1170" y="520" width="40" height="55" rx="3"/><rect x="1230" y="520" width="40" height="55" rx="3"/>
+    <rect x="1050" y="610" width="40" height="55" rx="3"/><rect x="1110" y="610" width="40" height="55" rx="3"/><rect x="1170" y="610" width="40" height="55" rx="3"/><rect x="1230" y="610" width="40" height="55" rx="3"/>
+  </g>
+
+  <!-- Green Lawn &amp; Promenade -->
+  <rect x="0" y="740" width="1600" height="160" fill="#0d3322"/>
+  <path d="M600 900 L720 740 L880 740 L1000 900 Z" fill="#2d3748"/>
+  <line x1="800" y1="740" x2="800" y2="900" stroke="#d4af37" stroke-width="2" stroke-dasharray="10,8"/>
+
+  <!-- Manicured Trees -->
+  <g fill="#166534">
+    <circle cx="180" cy="720" r="50"/><circle cx="210" cy="690" r="45"/><circle cx="150" cy="700" r="40"/>
+    <rect x="175" y="720" width="12" height="60" fill="#422006"/>
+    
+    <circle cx="1420" cy="720" r="50"/><circle cx="1390" cy="690" r="45"/><circle cx="1450" cy="700" r="40"/>
+    <rect x="1415" y="720" width="12" height="60" fill="#422006"/>
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="crestGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c2340"/>
+      <stop offset="100%" stop-color="#184373"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fce183"/>
+      <stop offset="50%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#997300"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer Gold Ring -->
+  <circle cx="60" cy="60" r="56" fill="url(#crestGrad)" stroke="url(#goldGrad)" stroke-width="3.5"/>
+  <circle cx="60" cy="60" r="49" fill="none" stroke="#d4af37" stroke-width="1.2" stroke-dasharray="3,2"/>
+  
+  <!-- Central Shield -->
+  <path d="M60 25 C76 25 84 30 84 46 C84 66 60 82 60 82 C60 82 36 66 36 46 C36 30 44 25 60 25 Z" fill="#061527" stroke="url(#goldGrad)" stroke-width="2"/>
+  
+  <!-- Open Book -->
+  <path d="M44 58 C50 53 58 54 60 56 C62 54 70 53 76 58 L76 68 C70 63 62 64 60 66 C58 64 50 63 44 68 Z" fill="#ffffff" stroke="#d4af37" stroke-width="1"/>
+  <line x1="60" y1="56" x2="60" y2="66" stroke="#0c2340" stroke-width="1.5"/>
+
+  <!-- Torch of Wisdom -->
+  <path d="M57 34 L63 34 L62 48 L58 48 Z" fill="url(#goldGrad)"/>
+  <path d="M60 28 C64 31 66 33 60 38 C54 33 56 31 60 28 Z" fill="#ff5722"/>
+  <circle cx="60" cy="30" r="2.5" fill="#ffeb3b"/>
+  
+  <!-- Motto Ribbon -->
+  <path d="M25 86 L33 82 L87 82 L95 86 L89 92 L60 90 L31 92 Z" fill="url(#goldGrad)"/>
+  <text x="60" y="88.5" font-family="'Segoe UI', Roboto, sans-serif" font-size="6.2" font-weight="bold" fill="#0c2340" text-anchor="middle" letter-spacing="0.5">SERVICE BEFORE SELF</text>
+  
+  <!-- School Text Outer -->
+  <text x="60" y="16" font-family="'Segoe UI', Roboto, sans-serif" font-size="6.5" font-weight="bold" fill="#fce183" text-anchor="middle" letter-spacing="1">DPS UKKUNAGARAM</text>
+  <text x="60" y="108" font-family="'Segoe UI', Roboto, sans-serif" font-size="5.8" font-weight="600" fill="#ffffff" text-anchor="middle" letter-spacing="0.8">VISAKHAPATNAM • ESTD 1991</text>
+</svg>
